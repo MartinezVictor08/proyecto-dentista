@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "149722975757",
+    "project_id": "cruddenitstab",
+    "storage_bucket": "cruddenitstab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149722975757:android:03a7312b264af8fb370f44",
+        "android_client_info": {
+          "package_name": "com.example.cruddentista"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuaTwM7PqmBPuAq9o3L9dlxB4uFCi0GCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
